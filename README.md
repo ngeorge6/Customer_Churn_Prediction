@@ -1,24 +1,56 @@
-Customer Churn Prediction
+# Customer Churn Prediction
 
-This project predicts customer churn using machine learning models.
+## Overview
+This project predicts customer churn using machine learning models. The pipeline trains multiple models, evaluates performance, and outputs results for review.
 
-Dataset
-Place the CSV files inside a folder called data:
-train.csv – training data
-test.csv – testing data
+## Dataset
+- Place the CSV files inside a folder called `data/`:  
+  - `train.csv` – training data  
+  - `test.csv` – testing data  
 
-Usage
-Open customer_churn_prediction.ipynb in JupyterLab or VS Code.
-Make sure the data folder contains the CSV files.
-Run all cells in order.
+## Models Used
+- Decision Tree  
+- Random Forest  
+- Support Vector Machine (SVM)  
+- Multi-Layer Perceptron (MLP)  
+- Ensemble Stacking  
 
-Models
-Decision Tree, Random Forest, Support Vector Machine, Multi-Layer Perceptron, and ensemble stacking.
+## Preprocessing
+- Missing numeric values are filled with the mean  
+- Categorical features are one-hot encoded  
 
-Output
-The notebook prints:
-Accuracy, confusion matrix, classification report for each model, and ensemble prediction score.
+## Usage
+1. Open the notebook:  
+```
+customer_churn_prediction.ipynb
+```
+2. Ensure the `data/` folder contains the CSV files  
+3. Run all cells in order  
 
-Notes
-Missing numeric values are filled with the mean.
-Categorical features are converted using one-hot encoding.
+## Output
+- The notebook prints:  
+  - Accuracy for each model  
+  - Confusion Matrix  
+  - Classification Report  
+  - Ensemble prediction score  
+
+## Project Structure
+```
+project_folder
+│
+├── data
+│   ├── train.csv
+│   └── test.csv
+│
+├── customer_churn_prediction.ipynb
+└── README.md
+```
+
+## Requirements
+- Python 3.x  
+- Libraries: `pandas`, `numpy`, `scikit-learn`  
+
+Install dependencies:
+```
+pip install pandas numpy scikit-learn
+```
